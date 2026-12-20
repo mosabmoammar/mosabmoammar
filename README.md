@@ -61,11 +61,24 @@ Alongside software, I research methods for early detection of cardiac conditions
 
 ### Research and machine learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+#### Signal processing and scientific Python
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![librosa](https://img.shields.io/badge/librosa-5A46FF?style=flat-square&logo=python&logoColor=white)
+![PyWavelets](https://img.shields.io/badge/PyWavelets-4B8BBE?style=flat-square&logo=python&logoColor=white)
+![MNE](https://img.shields.io/badge/MNE-087E8B?style=flat-square&logo=python&logoColor=white)
+![SoundFile](https://img.shields.io/badge/SoundFile-4B8BBE?style=flat-square&logo=python&logoColor=white)
+![pyroomacoustics](https://img.shields.io/badge/pyroomacoustics-3B6C8E?style=flat-square&logo=python&logoColor=white)
 
 ECG and PCG processing · MFDFA and DFA · spectral entropy · classical machine learning · medical image analysis
+
+#### Machine learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 ## Featured work
 
