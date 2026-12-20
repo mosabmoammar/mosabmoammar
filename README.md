@@ -4,11 +4,14 @@
 
 Khan Yunis, Gaza
 
-I build cross-platform mobile products and native Android applications, then apply machine learning to cardiac signals and medical data. My current work combines Flutter, Kotlin, Firebase, backend services, and evidence-based software architecture.
+I build cross-platform mobile products and native Android applications, with a research focus on signal processing for cardiac and medical data. My current work combines Flutter, Kotlin, Firebase, backend services, and evidence-based software architecture.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mosabmoammar)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mosab.abumoammar@gmail.com)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mosab-Abumoammar)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@mosabmoammar)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/mosabmoammar)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mosabmoammar)
 
 ---
 
@@ -105,3 +108,6 @@ Recent conference work includes ECG classification, phonocardiogram complexity a
 - [LinkedIn](https://www.linkedin.com/in/mosabmoammar)
 - [Email](mailto:mosab.abumoammar@gmail.com)
 - [ResearchGate](https://www.researchgate.net/profile/Mosab-Abumoammar)
+- [YouTube](https://www.youtube.com/@mosabmoammar)
+- [Facebook](https://www.facebook.com/mosabmoammar)
+- [Instagram](https://www.instagram.com/mosabmoammar)
